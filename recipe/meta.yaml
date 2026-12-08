@@ -1,11 +1,11 @@
 {% set name = "snowflake-ml-python" %}
-{% set version = "2.11.0" %}
+{% set version = "2.12.0" %}
 package:
   name: {{ name|lower }}
   version: {{ version }}
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/snowflake_ml_python-{{ version }}.tar.gz
-  sha256: 2a9dac1ee61dfae923ddebc39c5e8afdd097881cab8d72d305ad19c141f45465
+  sha256: 888402e8b03f26aaee55944f7c646d425479828d3edad87ccff81ba31f04b047
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolatio
